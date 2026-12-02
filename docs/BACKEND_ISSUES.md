@@ -1,3 +1,9 @@
+---
+verified at: 2026-12-02 (desktop 84f86a1 · исходный аудит 2026-11-24)
+owns: kwhale-desktop/crates/{kwhale-core,kwhale-audio,kwhale-launcher}
+breaks if: фиксятся открытые пункты OPEN в крейтах или меняется UI-бэкенд
+---
+
 # KWhale Desktop — Backend Issues
 
 Баги и находки по backend-ревью (2026-11-24). Крейты: `kwhale-core`, `kwhale-audio`, `kwhale-launcher`.
